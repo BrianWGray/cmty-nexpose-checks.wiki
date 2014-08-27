@@ -1,5 +1,16 @@
 Index of cmty vulnerability checks
 
+## xpath_webapps.xml
+    xpath_webapps.xml
+
+Summary: 
+Provides signatures used by some of the vulnerability checks below.
+
+Common location:
+/opt/rapid7/nexpose/plugins/webapp-fp/custom/xpath_webapps.xml
+
+Status:
+Per signature description within xpath_webapps.xml
 ## cmty-http-ricoh-no-password
     cmty-http-ricoh-no-password.xml
     cmty-http-ricoh-no-password.vck
@@ -9,6 +20,7 @@ Checks for Un-authenticated access to Ricoh Docment servers.
 
 Status: Active	
 	
+Requires: 
 
 ## cmty-http-synology-CVE-2013-6955
     cmty-http-synology-CVE-2013-6955.vck
@@ -17,3 +29,6 @@ Status: Active
 Summary: Checks Synology disk units for CVE-2013-6955.
 
 Status: Developement
+
+Requires: 
+DiskStaion signature within xpath_webapps.xml
