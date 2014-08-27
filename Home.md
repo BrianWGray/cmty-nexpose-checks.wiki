@@ -37,4 +37,4 @@ Common location:
 Status: Developement
 
 Requires: 
-DiskStaion signature within xpath_webapps.xml
+DiskStation signature within xpath_webapps.xml
