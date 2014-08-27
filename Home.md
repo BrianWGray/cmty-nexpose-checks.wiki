@@ -18,6 +18,9 @@ Per signature description within xpath_webapps.xml
 Summary: 
 Checks for Un-authenticated access to Ricoh Docment servers.
 
+Common location:
+/opt/rapid7/nexpose/plugins/java/1/CustomScanner/1/
+
 Status: Active	
 	
 Requires: 
@@ -27,6 +30,9 @@ Requires:
     cmty-http-synology-CVE-2013-6955.xml
 
 Summary: Checks Synology disk units for CVE-2013-6955.
+
+Common location:
+/opt/rapid7/nexpose/plugins/java/1/CustomScanner/1/
 
 Status: Developement
 
