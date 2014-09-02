@@ -26,8 +26,13 @@ Status: Active
 Requires: 
 
 ## cmty-http-synology-CVE-2013-6955
-    cmty-http-synology-CVE-2013-6955.vck
     cmty-http-synology-CVE-2013-6955.xml
+    cmty-http-synology-CVE-2013-6955.vck
+    cmty-http-synology-CVE-2013-6955_4_0.vck
+    cmty-http-synology-CVE-2013-6955_4_1.vck
+    cmty-http-synology-CVE-2013-6955_4_2.vck
+    cmty-http-synology-CVE-2013-6955_4_3.vck
+    
 
 Summary: Checks Synology disk units for CVE-2013-6955.
 
