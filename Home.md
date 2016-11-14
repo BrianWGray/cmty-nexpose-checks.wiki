@@ -1,3 +1,5 @@
+[Understanding Fingerprints and Vulnerability Checks](https://github.com/BrianWGray/cmty-nexpose-checks/wiki/Understanding-Fingerprints-and-Vulnerability-Checks)
+
 Index of cmty vulnerability checks
 
 ## xpath_webapps.xml
