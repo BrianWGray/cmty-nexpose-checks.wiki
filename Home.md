@@ -2,6 +2,12 @@
 
 Index of cmty vulnerability checks
 
+## cmty-memcached-amplification
+    cmty-memcached-amplification.xml
+    cmty-memcached-amplification.vck
+    memcached-restrict.sol
+    memcached-udp.xml
+
 Summary:
 Checks for UDP service running memcached and is accessible to the scan engine.
 
